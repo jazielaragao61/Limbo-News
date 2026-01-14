@@ -26,7 +26,7 @@
               <input type="password" name="password" placeholder="Senha" />
             </div>
             <input type="submit" value="Logar" class="btn solid" />
-            <p class="social-text">Nos sigam tambem em nossas <br>
+            <p class="social-text">Nos sigam também em nossas <br>
               redes sociais</p>
             <div class="social-media">
               <a href="#" class="social-icon">
@@ -43,7 +43,6 @@
               </a>
             </div>
            </form>
-          </form>
           <form action="assets/php/cadastro.php" class="sign-up-form" method="POST">
     <h2 class="title">Cadastrar</h2>
     <div class="input-field">
@@ -59,7 +58,7 @@
         <input type="password" name="password" placeholder="Senha" />
     </div>
             <input type="submit" class="btn" value="Cadastrar" />
-            <p class="social-text">Nos sigam tambem em nossas <br>
+            <p class="social-text">Nos sigam também em nossas <br>
               redes sociais</p>
             <div class="social-media">
               <a href="#" class="social-icon">
@@ -76,7 +75,6 @@
               </a>
             </div>
            </form>
-          </form>
         </div>
       </div>
 

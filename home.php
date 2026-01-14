@@ -86,7 +86,7 @@ if (!isset($_SESSION["username"])) {
 				<div class="hs-text">
 					<div class="container">
 						<h2>Os melhores <span>Games</span> Do Momento</h2>
-						<p>Aqui Voce encontrara as maiores novidades do mundo nerd em promeira mão</p>
+						<p>Aqui Voce encontrara as maiores novidades do mundo nerd em primeira mão</p>
 						<a href="#" class="site-btn">Read More</a>
 					</div>
 				</div>
@@ -96,7 +96,7 @@ if (!isset($_SESSION["username"])) {
 					<div class="container">
 						
 						<h2>Os melhores <span>Games</span> Do Momento</h2>
-						<p>Aqui Voce encontrara as maiores novidades do mundo nerd em promeira mão</p>
+						<p>Aqui Voce encontrara as maiores novidades do mundo nerd em primeira mão</p>
 						<a href="#" class="site-btn">Read More</a>
 					</div>
 				</div>
@@ -245,8 +245,8 @@ if (!isset($_SESSION["username"])) {
 							<div class="ti-text">
 								<h4>World Of WarCraft</h4>
 								<ul>
-									<li><span>Tournament Beggins:</span> June 20, 2018</li>
-									<li><span>Tounament Ends:</span> July 01, 2018</li>
+									<li><span>Tournament Begins:</span> June 20, 2018</li>
+									<li><span>Tournament Ends:</span> July 01, 2018</li>
 									<li><span>Participants:</span> 10 teams</li>
 									<li><span>Tournament Author:</span> Admin</li>
 								</ul>
@@ -263,8 +263,8 @@ if (!isset($_SESSION["username"])) {
 							<div class="ti-text">
 								<h4>DOOM</h4>
 								<ul>
-									<li><span>Tournament Beggins:</span> June 20, 2018</li>
-									<li><span>Tounament Ends:</span> July 01, 2018</li>
+									<li><span>Tournament Begins:</span> June 20, 2018</li>
+									<li><span>Tournament Ends:</span> July 01, 2018</li>
 									<li><span>Participants:</span> 10 teams</li>
 									<li><span>Tournament Author:</span> Admin</li>
 								</ul>
@@ -341,12 +341,12 @@ if (!isset($_SESSION["username"])) {
 	<section class="footer-top-section">
 		<div class="container">
 			<div class="footer-top-bg">
-				<img src="assets/img/footer-top-bg.png" alt="">
+				<img src="assets/img/footer-top-bg.png" alt="Footer Top Background">
 			</div>
 			<div class="row">
 				<div class="col-lg-4">
 					<div class="footer-logo text-white">
-						<img src="assets/img/lg3.png" alt="">
+						<img src="assets/img/lg3.png" alt="Footer Logo">
 						<p>Lorem ipsum dolor sit amet, consectetur adipisc ing ipsum dolor sit ame.</p>
 					</div>
 				</div>
@@ -381,7 +381,8 @@ if (!isset($_SESSION["username"])) {
 						</div>
 					</div>
 				</div>
-			
+			</div>
+		</div>
 	</section>
 	<!-- Seção superior do rodapé fim -->
 
